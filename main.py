@@ -2,7 +2,7 @@ import telebot
 
 
 
-bot = telebot.TeleBot('8606827006:AAGtP8PJRQsJNDNycFTT-yUGZsLWwBOqv5E')
+bot = telebot.TeleBot('BOT_TOKEN')
 
 
 @bot.message_handler(commands=['start', 'hello'])
